@@ -122,3 +122,8 @@ The script's header was checked against the game's own JS expression using the g
 202611051528 2b9001e369484b9d7db787cbd7a92b13   # node + package.nw/js/libs/md5.min.js
 X-Pmmf-Ac  md5("202611051528e67Y2i") = 2b9001e369484b9d7db787cbd7a92b13   # wq_coupon.py
 ```
+
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the model Claude Opus 5.5 and Alibaba's Qwen Code using the models Claude Fable 5, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 5, and Claude Sonnet 5.5 were used to accelerate the iteration of this project.
